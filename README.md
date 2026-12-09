@@ -1,0 +1,26 @@
+Vân Kỳ Lộ · Way of the Cloud Stone
+Game cờ vây cho Windows: bàn cờ giữa núi mây, nhạc cổ phong, tiếng thiên nhiên, danh hiệu để leo và máy KataGo kèm từ lúc tập tễnh tới khi thành cao thủ.
+
+Tải game
+👉 Tải bản mới nhất: mở mục Assets, tải VanKyLo.zip, giải nén ra một thư mục rồi bấm đúp VanKyLo.exe.
+
+Chạy trên Windows 10/11, không cần cài đặt.
+Lần đầu đánh với máy, KataGo tự dò card đồ họa, có thể mất vài phút. Các lần sau sẽ nhanh.
+Windows có thể hiện cảnh báo SmartScreen vì game chưa có chữ ký số: bấm More info → Run anyway.
+Có gì trong game
+Nhập Thế: đấu với KataGo từ 30 kyu tới 9 dan; bàn 9×9, 13×13, 19×19; luật Nhật / luật Trung; chấp 2–9 quân; bấm giờ; cho đi lại hoặc không. Tự Diễn: tự đặt quân cho cả hai bên.
+Kỳ Danh: thống kê các ván, đẳng cấp ước tính, 39 danh hiệu từ Sơ Tâm tới Nhập Thần.
+Quan chiến OGS: xem trực tiếp các ván trên online-go.com.
+Kỳ phổ: nạp và xem lại tệp SGF.
+Tĩnh Âm: trình nghe nhạc; Thính Phong: tiếng mưa, gió, suối, chim, chuông chùa.
+Cập nhật
+Mỗi lần mở game (khi có mạng), game hỏi trang này xem có bản mới không. Nếu có, game hiện bảng mời tải. Cập nhật chỉ cần chép VanKyLo.exe mới đè vào thư mục game; tên nhân vật, thành tích và ván đang dở vẫn được giữ nguyên.
+
+Dùng thế nào
+Chơi một mình, chơi cùng hội nhóm, mang đi giảng dạy đều thoải mái. Chỉ xin đừng mua bán hay chỉnh sửa game dưới bất kỳ hình thức nào.
+
+Dự án phi lợi nhuận. Làm vì vui, chia sẻ vì thương cờ.
+
+© 2026 Phan Quang Duy. All Rights Reserved. Liên hệ: facebook.com/phanduy1606
+
+Game dùng KataGo (MIT), font Alegreya, Lora, Noto Serif, Be Vietnam Pro (SIL OFL), Monkey's Audio SDK (BSD).

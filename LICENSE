@@ -1,0 +1,55 @@
+GIẤY PHÉP SỬ DỤNG – VÂN KỲ LỘ (Way of the Cloud Stone)
+Bản quyền © 2026 Phan Quang Duy. Bảo lưu mọi quyền (All Rights Reserved).
+
+Vân Kỳ Lộ là phần mềm miễn phí, phi lợi nhuận. Khi tải về hoặc sử dụng Vân Kỳ Lộ ("Phần mềm"),
+bạn đồng ý với các điều khoản dưới đây.
+
+1. ĐƯỢC PHÉP
+   a. Tải về, cài đặt và chơi Phần mềm miễn phí, cho mục đích cá nhân.
+   b. Dùng Phần mềm để chơi theo nhóm, sinh hoạt câu lạc bộ, giảng dạy và học cờ vây,
+      kể cả ở lớp học hay câu lạc bộ có thu học phí, miễn là không thu tiền cho chính Phần mềm.
+   c. Chia sẻ đường dẫn tải chính thức:
+      https://github.com/phanduy1606-ui/VanKyLo/releases/latest
+   d. Chia sẻ lại nguyên vẹn tệp VanKyLo.zip chính thức cho người khác, miễn phí, không sửa đổi.
+   e. Chụp ảnh màn hình, quay video, phát trực tiếp khi chơi Phần mềm.
+
+2. KHÔNG ĐƯỢC PHÉP
+   a. Bán, cho thuê, hoặc thu tiền dưới bất kỳ hình thức nào để đổi lấy Phần mềm hay quyền tải Phần mềm.
+   b. Chỉnh sửa, dịch ngược, giải nén, tách lấy hình ảnh, âm thanh, mã nguồn hoặc dữ liệu
+      của Phần mềm để dùng vào việc khác.
+   c. Phát hành lại Phần mềm (nguyên bản hoặc đã sửa) dưới tên khác, gỡ bỏ hoặc thay đổi
+      thông tin tác giả, thông tin bản quyền, mã QR, đường dẫn liên hệ có trong Phần mềm.
+   d. Gắn Phần mềm kèm quảng cáo, phần mềm khác, hoặc đăng lại trên trang tải có thu phí.
+
+3. THÀNH PHẦN CỦA BÊN THỨ BA
+   Phần mềm có dùng các thành phần mã nguồn mở sau, mỗi thành phần tuân theo giấy phép riêng
+   của nó (giấy phép này không giới hạn quyền của bạn đối với chúng):
+   - KataGo (https://github.com/lightvector/KataGo) – giấy phép MIT.
+   - Godot Engine (https://godotengine.org) – giấy phép MIT.
+   - Monkey's Audio SDK – giấy phép BSD (xem plugins\music\MonkeysAudio_License.txt).
+   - Font chữ Alegreya, Lora, Noto Serif, Be Vietnam Pro – giấy phép SIL Open Font License.
+   Các thành phần trên thuộc bản quyền của tác giả tương ứng.
+
+4. KHÔNG BẢO ĐẢM
+   Phần mềm được cung cấp "nguyên trạng" (as is), không kèm bất kỳ bảo đảm nào. Tác giả không chịu
+   trách nhiệm cho mọi thiệt hại phát sinh từ việc sử dụng Phần mềm. Phần mềm có kết nối mạng để
+   kiểm tra bản mới (GitHub) và xem ván cờ (online-go.com); không thu thập thông tin cá nhân.
+
+5. ỦNG HỘ
+   Mọi khoản "mời cà phê" qua mã QR trong Phần mềm là tự nguyện, không phải tiền mua Phần mềm
+   và không kèm thêm quyền nào ngoài giấy phép này.
+
+6. LIÊN HỆ
+   Muốn dùng Phần mềm ngoài phạm vi trên (hợp tác, tài trợ, sự kiện...), xin liên hệ tác giả:
+   Facebook: https://www.facebook.com/phanduy1606/
+   Discord : https://discord.gg/vSFg5eNH5q
+
+-------------------------------------------------------------------------------------------------
+SUMMARY (English)
+Copyright © 2026 Phan Quang Duy. All rights reserved.
+Vân Kỳ Lộ is free, non-commercial software. You may download, play, use it for group play and
+teaching, share the official download link or the unmodified official VanKyLo.zip free of charge,
+and record or stream gameplay. You may NOT sell or charge for it, modify, decompile or extract its
+assets or code, redistribute it under another name, remove author/copyright information, or bundle
+it with ads or other software. Third-party components (KataGo, Godot Engine, Monkey's Audio SDK,
+fonts) remain under their own licenses. Provided "as is", without warranty of any kind.

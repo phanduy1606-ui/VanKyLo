@@ -6,8 +6,12 @@ Game cờ vây cho Windows: bàn cờ giữa núi mây, nhạc cổ phong, tiế
 
 👉 **[Tải bản mới nhất](https://github.com/phanduy1606-ui/VanKyLo/releases/latest)**: ở mục *Assets*, tải **VanKyLo.zip** (đừng tải "Source code"). Giải nén ra một thư mục rồi bấm đúp `VanKyLo.exe`.
 
+> [!IMPORTANT]
+> ## ⏳ Ván đầu tiên: xin chờ vài phút!
+> **Lần đầu đánh với máy, KataGo phải dò card đồ họa của bạn — mất khoảng 5–10 phút, máy chưa đi nước nào.**
+> Game vẫn chạy bình thường (có dòng *"KataGo đang dò card đồ họa…"*), **đừng tắt game**. Việc này chỉ làm **một lần duy nhất**; từ ván sau máy đáp ngay.
+
 - Chạy trên Windows 10/11, không cần cài đặt.
-- Lần đầu đánh với máy, KataGo tự dò card đồ họa, có thể mất vài phút. Các lần sau vào ván ngay.
 - Windows có thể hiện cảnh báo SmartScreen vì game chưa có chữ ký số: bấm **More info → Run anyway**.
 
 ## Có gì trong game

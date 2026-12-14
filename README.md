@@ -1,4 +1,4 @@
-# Vân Kỳ Lộ · Way of the Cloud Stone
+# Vân Kỳ Lộ | Way of the Cloud Stone
 
 Game cờ vây cho Windows: bàn cờ giữa núi mây, nhạc cổ phong, tiếng suối reo chim hót, có danh hiệu để leo, và một ông máy KataGo đủ sức kèm bạn từ lúc tập tễnh tới khi thành cao thủ.
 

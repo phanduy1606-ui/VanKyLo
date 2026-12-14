@@ -7,9 +7,9 @@ Game cờ vây cho Windows: bàn cờ giữa núi mây, nhạc cổ phong, tiế
 👉 **[Tải bản mới nhất](https://github.com/phanduy1606-ui/VanKyLo/releases/latest)**: ở mục *Assets*, tải **VanKyLo.zip** (đừng tải "Source code"). Giải nén ra một thư mục rồi bấm đúp `VanKyLo.exe`.
 
 > [!IMPORTANT]
-> ## ⏳ Lần đầu mở game: chờ một chút!
-> Game hiện màn **"Làm Quen Với Máy"** khoảng 20 giây để chọn gói KataGo hợp với máy: **Mạnh** (card rời đời mới), **Cân bằng** (card rời) hoặc **Nhẹ** (chạy bằng CPU, máy yếu vẫn chơi được, không phải chờ dò card).
-> Gói Mạnh / Cân bằng: KataGo dò card đồ họa **1–5 phút, chạy ngầm** trong lúc bạn đặt tên nhân vật — **đừng tắt game**. Việc này chỉ làm một lần. Đổi gói bất cứ lúc nào trong **Thiết Lập**.
+> ## ⏳ Lần đầu mở game: chờ khoảng 10 giây
+> Game hiện màn **"Làm Quen Với Máy"** để thử sức CPU, rồi dùng gói KataGo **Nhẹ** (chạy bằng CPU, máy nào cũng chơi được, không phải chờ dò card).
+> Từ 20k tới 8d, gói Nhẹ đánh y như các gói dùng card. Máy có card đồ họa khỏe muốn KataGo mạnh hơn ở 9d và Kỳ Thánh: vào **Thiết Lập → Sức máy**, chọn **Cân bằng** hoặc **Mạnh**. Game cho máy đánh thử, báo thời gian mỗi nước và có chạy ổn không, rồi mới đổi.
 
 - Chạy trên Windows 10/11, không cần cài đặt.
 - Windows có thể hiện cảnh báo SmartScreen vì game chưa có chữ ký số: bấm **More info → Run anyway**.

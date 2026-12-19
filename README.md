@@ -25,17 +25,13 @@ Game cờ vây cho Windows: bàn cờ giữa núi mây, nhạc cổ phong, tiế
 
 ## Cập nhật
 
-Mỗi lần mở game (khi có mạng), game hỏi trang này xem có bản mới không. Nếu có, game hiện bảng mời tải. Cập nhật chỉ cần chép `VanKyLo.exe` mới đè vào thư mục game; tên nhân vật, thành tích và ván đang dở vẫn được giữ nguyên.
-
-## Cộng đồng
-
-💬 **[Vào Discord Vân Kỳ Lộ](https://discord.gg/vSFg5eNH5q)**: hỏi đáp, góp ý, báo lỗi, khoe ván hay và rủ nhau đánh cờ.
+Mỗi lần mở game (khi có mạng), game hỏi trang này xem có bản mới không. Nếu có, game hiện bảng mời tải. Từ bản 1.0.5, bấm **Cập Nhật Ngay** là game tự tải, cài và mở lại (bản cũ hơn thì tải gói `CapNhat_…zip` rồi chép đè vào thư mục game); tên nhân vật, thành tích và ván đang dở vẫn được giữ nguyên.
 
 ## Dùng thế nào
 
 Chơi một mình, chơi cùng hội nhóm, mang đi giảng dạy đều thoải mái. Chỉ xin đừng mua bán hay chỉnh sửa game dưới bất kỳ hình thức nào.
 
-Dự án phi lợi nhuận. Làm vì vui, chia sẻ vì thương cờ. Thấy game vui thì mời tác giả ly cà phê nhé: trong game bấm nút **ⓘ** ở góc dưới màn chính → **Mời Cafe Tác Giả**.
+Dự án phi lợi nhuận. Làm vì vui, chia sẻ vì thương cờ.
 
 © 2026 Phan Quang Duy. All Rights Reserved.
 Liên hệ: [facebook.com/phanduy1606](https://www.facebook.com/phanduy1606/)
